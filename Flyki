@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Aviation Services | Abdoudaim</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f4f6f8;
+    color:#333;
+}
+header{
+    background:#0a2a43;
+    color:white;
+    padding:25px;
+    text-align:center;
+}
+.lang-btn{
+    background:white;
+    color:#0a2a43;
+    padding:8px 12px;
+    border-radius:5px;
+    cursor:pointer;
+    display:inline-block;
+    margin-top:10px;
+}
+section{
+    max-width:900px;
+    margin:20px auto;
+    background:white;
+    padding:30px;
+    border-radius:8px;
+}
+h2{ color:#0a2a43; }
+ul{ line-height:1.8; }
+.btn{
+    background:#0a2a43;
+    color:white;
+    padding:12px 20px;
+    text-decoration:none;
+    border-radius:5px;
+    display:inline-block;
+    margin-top:15px;
+}
+footer{
+    text-align:center;
+    padding:15px;
+    font-size:14px;
+    color:#666;
+}
+.hidden{ display:none; }
+</style>
+
+<script>
+function showLang(lang){
+    document.getElementById("ar").classList.add("hidden");
+    document.getElementById("fr").classList.add("hidden");
+    document.getElementById(lang).classList.remove("hidden");
+}
+</script>
+</head>
+
+<body>
+
+<header>
+<h1>Aviation Online Services</h1>
+<p>Professional • Reliable • Fast</p>
+<div class="lang-btn" onclick="showLang('ar')">العربية</div>
+<div class="lang-btn" onclick="showLang('fr')">Français</div>
+</header>
+
+<!-- Arabic -->
+<div id="ar">
+<section>
+<h2>من أنا</h2>
+<p>
+أنا عبدالدائم، مختص في مجال الطيران، أقدّم خدمات احترافية أونلاين
+للطيارين والشركات الصغيرة، تشمل خطط الطيران والمراسلات الرسمية.
+</p>
+</section>
+
+<section>
+<h2>الخدمات</h2>
+<ul>
+<li>إعداد ومراجعة خطط الطيران</li>
+<li>صياغة مراسلات الطيران (عربي / فرنسي)</li>
+<li>متابعة التصاريح والتنسيق</li>
+<li>دعم الطيارين والشركات أونلاين</li>
+</ul>
+</section>
+
+<section>
+<h2>لماذا تختارني؟</h2>
+<ul>
+<li>خبرة عملية في مجال الطيران</li>
+<li>التزام بالإجراءات والدقة</li>
+<li>تعامل احترافي وسريع</li>
+</ul>
+</section>
+
+<section>
+<h2>تواصل معي</h2>
+<p>
+📧 Email: example@email.com<br>
+📱 WhatsApp: +222XXXXXXXX
+</p>
+<a class="btn" href="mailto:example@email.com">راسلني الآن</a>
+</section>
+</div>
+
+<!-- French -->
+<div id="fr" class="hidden">
+<section>
+<h2>À propos</h2>
+<p>
+Je suis Abdoudaim, spécialiste en aviation.
+Je fournis des services aéronautiques en ligne
+pour pilotes et petites compagnies.
+</p>
+</section>
+
+<section>
+<h2>Services</h2>
+<ul>
+<li>Préparation et vérification des plans de vol</li>
+<li>Rédaction de correspondances aéronautiques (FR / AR)</li>
+<li>Suivi des autorisations</li>
+<li>Assistance aéronautique en ligne</li>
+</ul>
+</section>
+
+<section>
+<h2>Pourquoi me choisir ?</h2>
+<ul>
+<li>Expérience dans le domaine aéronautique</li>
+<li>Rigueur et conformité</li>
+<li>Service rapide et professionnel</li>
+</ul>
+</section>
+
+<section>
+<h2>Contact</h2>
+<p>
+📧 Email: example@email.com<br>
+📱 WhatsApp: +222XXXXXXXX
+</p>
+<a class="btn" href="mailto:example@email.com">Contactez-moi</a>
+</section>
+</div>
+
+<footer>
+© 2026 – Aviation Online Services
+</footer>
+
+</body>
+</html>
